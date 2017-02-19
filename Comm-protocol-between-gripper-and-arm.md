@@ -10,3 +10,5 @@ powerDisable = 4;
 
 Messages from gripper:
 GripperOvercurrent = 5;
+
+When transmitting multi byte data such as speed, least significant bits go first
