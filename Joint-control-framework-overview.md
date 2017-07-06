@@ -1,1 +1,1 @@
-[have a link](https://docs.google.com/a/mst.edu/document/d/1GeJwipGQ3sInkr9yA2Q6938WvO5EkU_a4j-4ek3Youw/edit?usp=sharing)
+[have a link](https://docs.google.com/a/mst.edu/document/d/1GeJwipGQ3sInkr9yA2Q6938WvO5EkU_a4j-4ek3Youw/edit?usp=sharing). Also see the readme.md found in the joint control framework's file folder
