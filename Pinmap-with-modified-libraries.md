@@ -1,4 +1,4 @@
-![Modified Energia TM4C1294 pinmap with MRDT PWM libraries](http://i.imgur.com/cjLsKoz.jpg)
+![Modified Energia TM4C1294 pinmap with MRDT PWM libraries](http://i.imgur.com/jL9XM0z.jpg)
 
 Right click -- open in new tab to see better
 
