@@ -3,7 +3,7 @@
 # Rove Joint Control Framework
 
 ## Overview
-Programmers: Drue Satterfield, David Strickland
+Programmers: Drue Satterfield, David Strickland, Eli Verbrugge, Joseph Hall, Cat Sauer, Timur 
 
 Used for controlling motor controllers/drivers and easily manipulating joints. 
 The basics are: there's four modules that work together to control the joints; a joint manager class to oversee the other two and general operation, an algorithm class to control any special controls features, an output class to control the hardware layer at the bottom, and a FeedbackDevice class that represents sensors, generally for giving information to the algorithm class. The user interacts with the joint interface for main joint manipulation and management, while individual classes can be called to modify settings of operation specfically associated with them.
